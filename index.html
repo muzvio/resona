@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://resona.muzvio.com/og-image.jpg">
 <meta name="theme-color" content="#141e26">
-<script>try{var k='resona-lang',s=localStorage.getItem(k);if(!s&&/^hu\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||'')&&!/[?&]lang=en/.test(location.search))location.replace('hu/index.html')}catch(e){}</script>
+<script>try{var k='resona-lang',s=localStorage.getItem(k);if(!/[?&]lang=en/.test(location.search)&&(s==='hu'||(!s&&/^hu\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||''))))location.replace('hu/index.html')}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
 <style>
