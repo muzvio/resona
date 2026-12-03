@@ -42,7 +42,7 @@ h2{font-size:clamp(32px,4vw,52px);line-height:1.05;font-weight:800}
 .muted{color:#C9D1DA}
 /* fejléc */
 header{position:absolute;left:0;right:0;top:0;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px clamp(20px,4vw,56px)}
-.logo{color:#F2EEF8;text-decoration:none;font-weight:800;letter-spacing:.18em;font-size:15px}
+.logo{display:block}.logo img{height:22px;width:auto}
 nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,32px);font-size:14px;font-weight:500}
 nav a{color:#F2EEF8;text-decoration:none}nav a:hover{color:#CCFF00}
 nav .pill{font-size:14px;padding:11px 18px;min-height:44px}
@@ -107,6 +107,11 @@ nav .pill{font-size:14px;padding:11px 18px;min-height:44px}
 .contact h2{font-size:clamp(36px,6vw,80px);line-height:1;margin-bottom:16px}
 .contact p{margin:0 0 28px;font-size:18px}
 .contact a{font-size:clamp(22px,3vw,34px);font-weight:600}
+.credits{border-top:1px solid rgba(242,238,248,.12);display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:32px clamp(48px,8vw,120px);padding:48px clamp(20px,4vw,56px)}
+.cr{display:flex;flex-direction:column;align-items:center;gap:14px}
+.cr a,.cr .lb{height:84px;display:flex;align-items:center}
+.cr span{font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#A9B4C0}
+.cr .cm,.cr .cl{width:170px;height:auto}
 footer{border-top:1px solid rgba(242,238,248,.12);padding:28px clamp(20px,4vw,56px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:#A9B4C0}
 footer a{color:#A9B4C0}footer nav{gap:20px;font-size:14px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -114,7 +119,7 @@ footer a{color:#A9B4C0}footer nav{gap:20px;font-size:14px}
 </head>
 <body>
 <header>
-<a class="logo" href="https://muzvio.com">MUZVIO</a>
+<a class="logo" href="https://muzvio.com"><img src="img/logo-muzvio.png" alt="MUZVIO" width="110" height="28"></a>
 <nav aria-label="Main">
 <a class="nl" href="#watch">Watch</a>
 <a class="nl" href="#how">How it works</a>
@@ -193,6 +198,10 @@ footer a{color:#A9B4C0}footer nav{gap:20px;font-size:14px}
 <h2>Let’s make your room resonate.</h2>
 <p class="muted">Bookings, collaborations and questions.</p>
 <a href="mailto:sam@muzvio.com">sam@muzvio.com</a>
+</section>
+<section class="credits" aria-label="Credits">
+<div class="cr"><span>RESONA by</span><a href="https://muzvio.com"><img src="img/logo-muzvio.png" alt="MUZVIO" width="480" height="122" loading="lazy" class="cm"></a></div>
+<div class="cr"><span>powered by</span><span class="lb"><img src="img/logo-liminal.png" alt="Liminal Stories" width="480" height="235" loading="lazy" class="cl"></span></div>
 </section>
 </main>
 <footer>
