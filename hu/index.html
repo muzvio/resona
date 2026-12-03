@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RESONA by MUZVIO – interaktív audiovizuális installáció</title>
+<meta name="description" content="RESONA by MUZVIO – interaktív audiovizuális installáció. Egy tér, ahol a mozdulataid zenévé válnak.">
+<link rel="canonical" href="https://resona.muzvio.com/hu/">
+<link rel="alternate" hreflang="en" href="https://resona.muzvio.com/">
+<link rel="alternate" hreflang="hu" href="https://resona.muzvio.com/hu/">
+<link rel="alternate" hreflang="x-default" href="https://resona.muzvio.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://resona.muzvio.com/hu/">
+<meta property="og:title" content="RESONA by MUZVIO – interaktív audiovizuális installáció">
+<meta property="og:description" content="RESONA by MUZVIO – interaktív audiovizuális installáció. Egy tér, ahol a mozdulataid zenévé válnak.">
+<meta property="og:image" content="https://resona.muzvio.com/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="hu_HU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://resona.muzvio.com/og-image.jpg">
+<meta name="theme-color" content="#141e26">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:#141e26;color:#F2EEF8;font-family:Inter,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#CCFF00}a:hover{color:#e6ff80}
+img,video{display:block;max-width:100%}
+.split img,.step img{height:auto}
+:focus-visible{outline:2px solid #CCFF00;outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:clamp(20px,4vw,56px);padding-right:clamp(20px,4vw,56px)}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:600;font-size:16px;padding:14px 24px;border-radius:999px;border:1px solid transparent;cursor:pointer;font-family:inherit;line-height:1.2;min-height:48px}
+.pill.lime{background:#CCFF00;color:#141e26}.pill.lime:hover{background:#dbff4d;color:#141e26}
+.pill.light{background:#F2EEF8;color:#141e26}.pill.light:hover{background:#fff;color:#141e26}
+.pill.ghost{color:#F2EEF8;border-color:rgba(242,238,248,.5)}.pill.ghost:hover{border-color:#F2EEF8;color:#F2EEF8}
+h1,h2,h3{margin:0}
+h2{font-size:clamp(32px,4vw,52px);line-height:1.05;font-weight:800}
+.kick{color:#CCFF00;font-size:12px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;margin-bottom:14px}
+.muted{color:#C9D1DA}
+/* fejléc */
+header{position:absolute;left:0;right:0;top:0;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px clamp(20px,4vw,56px)}
+.logo{color:#F2EEF8;text-decoration:none;font-weight:800;letter-spacing:.18em;font-size:15px}
+nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,32px);font-size:14px;font-weight:500}
+nav a{color:#F2EEF8;text-decoration:none}nav a:hover{color:#CCFF00}
+nav .pill{font-size:14px;padding:11px 18px;min-height:44px}
+.lang{display:flex;gap:2px;border:1px solid rgba(242,238,248,.3);border-radius:999px;padding:3px}
+.lang a,.lang span{font-size:12px;font-weight:600;padding:6px 9px;border-radius:999px;color:#F2EEF8}
+.lang span{background:rgba(242,238,248,.18)}
+@media (max-width:760px){nav .nl{display:none}}
+/* nyitókép */
+.hero{position:relative;min-height:clamp(600px,92svh,900px);display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-end;padding:0 clamp(20px,4vw,56px) clamp(48px,7vw,96px);overflow:hidden;isolation:isolate}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:22% center;z-index:-2}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,30,38,0) 70%,#141e26 100%),linear-gradient(90deg,rgba(20,30,38,0) 30%,rgba(20,30,38,.72) 100%)}
+@media (max-width:760px){.hero:after{background:linear-gradient(180deg,rgba(20,30,38,0) 35%,rgba(20,30,38,.85) 80%,#141e26 100%)}}
+.hero-text{max-width:900px;text-align:right}
+.hero .kick{font-size:clamp(11px,1.1vw,14px);letter-spacing:.32em}
+.hero h1{font-size:clamp(64px,12vw,170px);line-height:.9;font-weight:800;letter-spacing:.04em}
+.hero .by{display:block;font-size:clamp(14px,1.4vw,18px);font-weight:600;letter-spacing:.32em;margin-top:10px}
+.hero .tag{margin:18px 0 0;font-size:clamp(22px,2.6vw,36px)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero .btns{justify-content:flex-end}
+/* szakaszok */
+.sec{padding-top:clamp(64px,9vw,128px);padding-bottom:clamp(64px,9vw,128px)}
+.dark{background:#0f171d}
+.split{display:flex;flex-wrap:wrap;gap:clamp(32px,5vw,72px);align-items:center}
+.split>*{flex:1 1 420px;min-width:0}
+.split p{margin:0 0 16px;font-size:18px;line-height:1.6}
+.split h2{margin-bottom:20px}
+.split img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:28px}
+.head p{margin:0;font-size:16px;color:#A9B4C0;max-width:420px}
+.film{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:16/9;background:#000}
+.film video{width:100%;height:100%;object-fit:cover}
+.film .play{position:absolute;inset:0;width:100%;height:100%;border:0;background:rgba(0,0,0,.2);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.film .play span{width:88px;height:88px;border-radius:50%;background:#CCFF00;display:flex;align-items:center;justify-content:center;transition:transform .2s}
+.film .play:hover span{transform:scale(1.06)}
+.film .meta{position:absolute;left:20px;bottom:18px;font-size:13px;font-weight:500;color:#F2EEF8;pointer-events:none}
+.film.on .play,.film.on .meta{display:none}
+.steps{display:flex;flex-wrap:wrap;gap:24px;margin-top:40px}
+.step{flex:1 1 300px;min-width:0}
+.step img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.step .n{color:#CCFF00;font-weight:600;font-size:14px;letter-spacing:.2em;margin:20px 0 8px}
+.step h3{font-size:24px;font-weight:600;margin-bottom:8px}
+.step p{margin:0;font-size:16px;line-height:1.55}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px;padding:0;list-style:none}
+.chips li{font-size:14px;border:1px solid rgba(242,238,248,.25);border-radius:999px;padding:9px 16px}
+.gal{max-width:1328px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.gal .row{display:flex;flex-wrap:wrap;gap:12px}
+.gal img{min-width:0;object-fit:cover;border-radius:14px}
+.gal .wide{flex:999 1 560px;height:clamp(300px,38vw,540px)}
+.gal .tall{flex:1 1 300px;height:clamp(420px,38vw,540px);object-position:center 30%}
+.gal .row+.row .wide{height:clamp(300px,34vw,480px)}.gal .row+.row .tall{height:clamp(420px,34vw,480px)}
+.cards{display:flex;flex-wrap:wrap;gap:24px}
+.card{background:#1b2733;border-radius:20px;padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;min-width:0}
+.card.a{flex:1 1 460px}.card.b{flex:1 1 360px}
+.card h2{font-size:clamp(28px,3.2vw,40px);line-height:1.1;margin-bottom:16px}
+.card p{margin:0 0 12px;font-size:17px;line-height:1.6}
+.card .btns{margin-top:auto;padding-top:16px}
+.dates{list-style:none;margin:0;padding:0}
+.dates li{border-top:1px solid rgba(242,238,248,.15);padding:14px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-size:16px}
+.dates b{font-weight:600}.dates span{color:#A9B4C0}
+.note{border-top:1px solid rgba(242,238,248,.15);padding:18px 0 8px;font-size:16px;color:#A9B4C0;margin:0}
+.contact{text-align:center;padding-top:clamp(72px,10vw,140px);padding-bottom:clamp(72px,10vw,140px)}
+.contact h2{font-size:clamp(36px,6vw,80px);line-height:1;margin-bottom:16px}
+.contact p{margin:0 0 28px;font-size:18px}
+.contact a{font-size:clamp(22px,3vw,34px);font-weight:600}
+footer{border-top:1px solid rgba(242,238,248,.12);padding:28px clamp(20px,4vw,56px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:#A9B4C0}
+footer a{color:#A9B4C0}footer nav{gap:20px;font-size:14px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="https://muzvio.com">MUZVIO</a>
+<nav aria-label="Main">
+<a class="nl" href="#watch">Videó</a>
+<a class="nl" href="#how">Hogyan működik?</a>
+<a class="nl" href="#venues">Helyszíneknek</a>
+<div class="lang"><span aria-current="true">HU</span><a href="../index.html" hreflang="en" lang="en" onclick="try{localStorage.setItem('resona-lang','en')}catch(e){}">EN</a></div>
+<a class="pill lime" href="#venues">Foglalás</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<img class="poster" src="../media/hero-poster.jpg" alt="">
+<video autoplay muted loop playsinline preload="auto" poster="../media/hero-poster.jpg" aria-label="A RESONA működés közben (néma videó)"><source src="../media/hero-loop.mp4" type="video/mp4"></video>
+<div class="hero-text">
+<div class="kick">MUZVIO interaktív audiovizuális installációja</div>
+<h1>RESONA<span class="by">by MUZVIO</span></h1>
+<p class="tag">Music. Yours to feel.</p>
+<div class="btns"><a class="pill light" href="#watch"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5 12 7 3 12.5Z" fill="currentColor"/></svg>Nézd meg hanggal</a><a class="pill ghost" href="#venues">Foglald le</a></div>
+</div>
+</section>
+
+<section class="sec"><div class="wrap split">
+<div><h2>Zene, ami rád vár</h2><p class="muted">Egy sötét szoba, egy vetített univerzum és egy dal, ami sosincs teljesen kész. A térben halk ambient zene szól, a dobok, a basszus, a zongora és az ütőhangszerek pedig csak arra várnak, hogy megszólaltasd őket.</p><p class="muted">Tartsd a kezed az egyik világító pont fölé, és egy újabb zenei réteg kapcsolódik be, pontosan a ritmushoz igazodva. Minden látogató a dal saját változatát hozhatja létre, így nincs két egyforma élmény.</p></div>
+<img src="../img/intro-splash.jpg" alt="Egy látogató kitárt karral, mögötte fehér fröccs a falon" loading="lazy" width="1600" height="900">
+</div></section>
+
+<section id="watch" class="sec dark"><div class="wrap">
+<div class="head"><h2>Ne csak nézd, hallgasd</h2><p>Kapcsold be a hangot. A videón látható mozdulatok mindegyike formálja a zenét.</p></div>
+<div class="film" id="film">
+<video id="filmv" preload="none" playsinline poster="../img/zones.jpg"><source src="../media/resona-film.mp4" type="video/mp4"></video>
+<button class="play" type="button" aria-label="A RESONA videó lejátszása"><span><svg width="30" height="30" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 2 12 7 4 12Z" fill="#141e26"/></svg></span></button>
+<div class="meta">RESONA · 0:40 · hanggal</div>
+</div>
+</div></section>
+
+<section id="how" class="sec"><div class="wrap">
+<h2>Hogyan működik?</h2>
+<div class="steps">
+<div class="step"><img src="../img/step-enter.jpg" alt="Sapkás látogató a fényben" loading="lazy" width="1600" height="900"><div class="n">01</div><h3>Lépj be</h3><p class="muted">A tér önmagában is él, de ahogy belépsz, a csillagok, a formák és a színek reagálnak a jelenlétedre.</p></div>
+<div class="step"><img src="../img/zones.jpg" alt="Kezek a falon világító körök fölött" loading="lazy" width="1600" height="900"><div class="n">02</div><h3>Állítsd össze a zenét</h3><p class="muted">Tartsd a kezed valamelyik világító pont fölé, és szólaltasd meg a dobokat, a basszust, a zongorát vagy az ütőhangszereket. Minden új zenei elem pontosan illeszkedik a ritmushoz.</p></div>
+<div class="step"><img src="../img/step-play.jpg" alt="Látogató az élő szintin játszik, mellette zöld fröccs a falon" loading="lazy" width="1600" height="900"><div class="n">03</div><h3>Játssz</h3><p class="muted">Aktiváld az élő szintetizátort, és játssz dallamokat a karod mozdulataival. Egyedül vagy akár másokkal együtt. Vízszintesen egy oktáv, felette egy magasabb, alatta egy mélyebb.</p></div>
+</div>
+<ul class="chips"><li>Nincs szükség vezérlőeszközökre vagy viselhető érzékelőkre</li><li>Egyszerre többen is játszhatnak</li><li>Nem szükséges zenei előképzettség</li><li>MUZVIO eredeti zenéjével</li></ul>
+</div></section>
+
+<section aria-label="Galéria" style="padding:0 clamp(20px,4vw,56px) clamp(64px,9vw,128px)">
+<div class="gal">
+<div class="row"><img class="wide" src="../img/gallery-silhouette.jpg" alt="Sötét sziluett egy piros, csillagos fal előtt" loading="lazy"><img class="tall" src="../img/gallery-portrait.jpg" alt="Visszanéző látogató rózsaszín vetített fényben" loading="lazy"></div>
+<div class="row"><img class="tall" src="../img/gallery-rings.jpg" alt="Látogató két sárga, világító gyűrű között" loading="lazy"><img class="wide" src="../img/gallery-cyan.jpg" alt="Látogató cián, rózsaszín és sárga fényben" loading="lazy"></div>
+</div>
+</section>
+
+<section id="venues" class="sec dark"><div class="wrap cards">
+<div class="card a">
+<div class="kick">Galériáknak, fesztiváloknak és rendezvényeknek</div>
+<h2>Mutasd meg Te is</h2>
+<p class="muted">Galériákba, múzeumokba, fesztiválokra, klubestekre és márkarendezvényekre.</p><p class="muted">A RESONA by MUZVIO egy elsötétíthető helyiségből olyan hangszert hoz létre, amelyen maga a közönség játszhat.</p>
+<div class="btns"><a class="pill lime" href="mailto:sam@muzvio.com?subject=RESONA%20érdeklődés">Érdeklődés</a></div>
+</div>
+<div class="card b" id="dates-card">
+<div id="has-dates" hidden>
+<div class="kick">Próbáld ki személyesen</div>
+<h2>Következő időpontok</h2>
+<ul class="dates" id="dates"></ul>
+<p class="note">Az új helyszínekről és időpontokról az Instagramon értesülhetsz.</p>
+</div>
+<div id="no-dates">
+<div class="kick">Próbáld ki személyesen</div>
+<h2>Szívesen kipróbálnád a saját városodban?</h2>
+<p class="muted">A RESONA by MUZVIO más helyszíneken is bemutatható. Kövesd a MUZVIO oldalát a következő időpontokért, vagy ajánlj egy helyszínt, ahol szívesen megtapasztalnád az installációt.</p>
+</div>
+<div class="btns"><a class="pill light" href="https://www.instagram.com/muzvio/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>Kövess Instagramon</a><a class="pill ghost" id="suggest" href="mailto:sam@muzvio.com?subject=RESONA%20helyszínajánlás">Ajánlj egy helyszínt</a></div>
+</div>
+</div></section>
+
+<section class="wrap contact">
+<h2>Keltsünk életre egy újabb teret</h2>
+<p class="muted">Meghívások, művészeti együttműködések és egyéb kérdések.</p>
+<a href="mailto:sam@muzvio.com">sam@muzvio.com</a>
+</section>
+</main>
+<footer>
+<span>Koncepció, zene és fejlesztés: MUZVIO</span>
+<nav aria-label="Footer"><a href="https://muzvio.com">muzvio.com</a><a href="https://www.instagram.com/muzvio/">Instagram</a></nav>
+</footer>
+<script>
+(function(){
+var C={"dates": [["2026-12-03", "17:00", "18:00", "Debrecen", "Piac utca"], ["2026-12-07", "17:00", "18:00", "Debrecen", "Piac utca"], ["2026-12-10", "17:00", "18:00", "Debrecen", "Piac utca"], ["2026-12-14", "17:00", "18:00", "Debrecen", "Piac utca"], ["2026-12-17", "17:00", "18:00", "Debrecen", "Piac utca"]], "days": ["vasárnap", "hétfő", "kedd", "szerda", "csütörtök", "péntek", "szombat"], "months": ["január", "február", "március", "április", "május", "június", "július", "augusztus", "szeptember", "október", "november", "december"], "lang": "hu"};
+// időpontok: csak a még el nem múltak látszanak (budapesti idő szerint)
+function end(d,e){var m=+d.slice(5,7);var off=(m>3&&m<11)?'+02:00':'+01:00';return new Date(d+'T'+e+':00'+off)}
+var now=new Date(),list=document.getElementById('dates'),up=C.dates.filter(function(x){return end(x[0],x[2])>now});
+if(up.length){
+ up.forEach(function(x){var dt=new Date(x[0]+'T12:00:00'),d=dt.getDate(),mo=C.months[dt.getMonth()],wd=C.days[dt.getDay()];
+  var label=C.lang==='hu'?(mo.charAt(0).toUpperCase()+mo.slice(1)+' '+d+'., '+wd):(wd+' '+d+' '+mo);
+  var li=document.createElement('li');var b=document.createElement('b');b.textContent=label;var s=document.createElement('span');s.textContent=x[1]+'–'+x[2]+' · '+x[3]+', '+x[4];li.appendChild(b);li.appendChild(s);list.appendChild(li)});
+ document.getElementById('has-dates').hidden=false;document.getElementById('no-dates').hidden=true;document.getElementById('suggest').hidden=true;
+}
+// film: a nagy lejátszógomb indítja, utána a videó saját vezérlői
+var f=document.getElementById('film'),v=document.getElementById('filmv');
+f.querySelector('.play').addEventListener('click',function(){f.classList.add('on');v.controls=true;v.play()});
+v.addEventListener('play',function(){f.classList.add('on')});
+// nyitóvideó: aki kérte, hogy kevesebb legyen a mozgás, annak állókép
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){var hv=document.querySelector('.hero video');hv.removeAttribute('autoplay');hv.pause()}
+// a nyelvválasztás megjegyzése
+try{localStorage.setItem('resona-lang',C.lang)}catch(e){}
+})();
+</script>
+</body>
+</html>
