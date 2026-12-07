@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://resona.muzvio.com/sitemap.xml

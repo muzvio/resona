@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://resona.muzvio.com/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://resona.muzvio.com/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://resona.muzvio.com/hu/"/>
+  </url>
+  <url>
+    <loc>https://resona.muzvio.com/hu/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://resona.muzvio.com/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://resona.muzvio.com/hu/"/>
+  </url>
+</urlset>
